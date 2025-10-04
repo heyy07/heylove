@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<script src="https://kit.fontawesome.com/a14ae32021.js" crossorigin="anonymous"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>This one is for my chupraa</title>
+
+<style type="text/css">
+@font-face {
+	font-family: digit;
+	src: url('digital-7_mono.ttf') format("truetype");
+}
+</style>
+<link href="css/default.css" type="text/css" rel="stylesheet">
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/garden.js"></script>
+<script type="text/javascript" src="js/functions.js"></script>
+
+</head>
+
+<body>
+
+<div id="mainDiv">
+	<div id="content">
+		<div id="code">
+    <span class="comments">/**</span><br />
+    <span class="space"/><span class="comments">*THE CODE OF MY LOVE FOR YOU</span><br />
+    <span class="space"/><span class="comments">*/</span><br />
+    Hey Veerla Chuprathik Yadav!<br />
+    I just want to tell you how grateful I am to have met such a beautiful man;<br />
+    <span class="comments">// You made me feel butterflies in my stomach.</span><br />
+    Where you are is where I want to be;<br />
+    You walked into my life and made a mark;<br />
+    You brighten up my world like no one else.<br />
+    <span class="comments">// Cute, sweet, hot, handsome, adorable… words aren’t enough.</span><br />
+    Every day I find something new to love about you;<br />
+    I’m so lucky to have you in my life;<br />
+    You never fail to make me smile, even when I’m sad.<br />
+    <br>
+    Even through fights, doubts, and waiting,<br />
+    <span class="comments">// My love for you never fades.</span><br />
+    I adore every detail about you — your voice, your laugh, your eyes, your presence.<br />
+    You are my soulmate, my heartbeat, my forever.<br />
+    <br>
+    I love you endlessly, stubbornly, truly.<br />
+    And no silence, no distance, no misunderstanding<br />
+    can ever reduce my love for you.<br />
+    <br>
+    Touch the heart below if you feel my love 💖<br />
+    <br>
+    <span id="heartspan">
+    <a href="3.html"><i class="fas fa-heart" id="icon"></i></a>
+    </span>
+</div>
+
+		<div id="loveHeart">
+    <canvas id="garden"></canvas>
+    <div id="words">
+        <div id="messages">
+            Chuprathik FOREVER
+            <div id="elapseClock"></div>
+        </div>
+        <div id="loveu">
+            I LOVE YOU SO MUCH<br/>
+            <div class="signature">- Mokshitha 🫶🏻</div>
+        </div>
+    </div>
+</div>
+
+
+<script type="text/javascript">
+var offsetX = $("#loveHeart").width() / 2;
+var offsetY = $("#loveHeart").height() / 2 - 55;
+var together = new Date();
+together.setFullYear(2022, 8, 7); // 8 = September
+together.setHours(12);
+together.setMinutes(3);
+together.setSeconds(0);
+together.setMilliseconds(0);
+
+
+if (!document.createElement('canvas').getContext) {
+	var msg = document.createElement("div");
+	msg.id = "errorMsg";
+	msg.innerHTML = "Your browser doesn't support HTML5!<br/>Recommend use Chrome 14+/IE 9+/Firefox 7+/Safari 4+"; 
+	document.body.appendChild(msg);
+	$("#code").css("display", "none")
+	$("#copyright").css("position", "absolute");
+	$("#copyright").css("bottom", "10px");
+	document.execCommand("stop");
+} else {
+	setTimeout(function () {
+		startHeartAnimation();
+	}, 5000);
+
+	timeElapse(together);
+	setInterval(function () {
+		timeElapse(together);
+	}, 500);
+
+	adjustCodePosition();
+	$("#code").typewriter();
+}
+</script>
+</body>
+</html>

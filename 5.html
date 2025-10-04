@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever Together</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap');
+
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #171515, #fff5f8, #232121);
+        font-family: 'Poppins', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .container {
+        max-width: 850px;
+        background: rgba(210, 205, 205, 0.9);
+        padding: 50px 30px;
+        border-radius: 20px;
+        box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+        font-family: 'Great Vibes', cursive;
+        font-size: 3rem;
+        color: #322c2e;
+        margin-bottom: 25px;
+    }
+
+    p {
+        font-size: 1.2rem;
+        color: #444;
+        line-height: 1.8;
+        margin-bottom: 15px;
+    }
+
+    .highlight {
+        color: #81153b;
+        font-weight: 500;
+    }
+
+    .final-love {
+        margin-top: 30px;
+        font-size: 2rem;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: #000000;
+    }
+
+    .heart {
+        display: inline-block;
+        font-size: 2rem;
+        color: #a3848c;
+        animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.3); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Floating subtle hearts in background */
+    .floating-heart {
+        position: absolute;
+        font-size: 1.5rem;
+        color: rgba(255, 102, 133, 0.4);
+        animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+        0% { transform: translateY(100vh) scale(0.8); opacity: 0.8; }
+        50% { opacity: 1; }
+        100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Forever Together </h1>
+    <p>
+        Through every <span class="highlight">fight, smile, and tear</span>,  
+        one thing will always remain — <span class="highlight">you and me</span>.  
+    </p>
+    <p>
+        Let’s promise to <span class="highlight">choose each other</span> every single day,  
+        no matter how hard life gets.  
+    </p>
+    <p>
+        When the world feels heavy, I want to be your <span class="highlight">peace</span>.  
+        When the days feel dark, I want to be your <span class="highlight">light</span>.  
+    </p>
+    <p>
+        No distance, no silence, no storm can ever break what we share.  
+        Our love is <span class="highlight">strong, stubborn, and endless</span>.  
+    </p>
+    <p>
+        So here’s my heart, all of it, forever yours.  
+        Let’s walk this journey side by side,  
+        and never let go of the hands that found each other.  
+    </p>
+    <p class="final-love">
+        I Love You, forever & ever & everrr...❤️
+    </p>
+</div>
+
+
+<script>
+// floating background hearts
+for (let i = 0; i < 20; i++) {
+    let heart = document.createElement("div");
+    heart.classList.add("floating-heart");
+    heart.textContent = "💗";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 6 + 5) + "s";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
